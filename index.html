@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Grade Calculator</h2>
+
+    <input type="text" id="studentName" placeholder="Student Name">
+
+    <input type="number" id="math" placeholder="Math Marks" >
+    <input type="number" id="js" placeholder="JavaScript Marks">
+    <input type="number" id="english" placeholder="English Marks">
+    <input type="number" id="networking" placeholder="Networking Marks">
+
+
+    <button id="calculateBtn">Calculate Result</button>
+
+    <p id="message"></p>
+
+    <div id="result">
+      <p><strong>Name:</strong> <span id="nameResult"></span></p>
+      <p><strong>Total:</strong> <span id="totalResult"></span></p>
+      <p><strong>Average:</strong> <span id="averageResult"></span></p>
+      <p><strong>Grade:</strong> <span id="gradeResult"></span></p>
+      <p><strong>Status:</strong> <span id="statusResult"></span></p>
+
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
